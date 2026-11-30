@@ -1,0 +1,9 @@
+# GitHub·Pages에 올리지 않는 파일 (내 컴퓨터에만 둠)
+# 로컬 전용 도구
+local/
+# 작업 메모
+HANDOFF.md
+# 디자인 원본(SCSS) — 사이트는 style.css만 사용
+scss/
+# 에디터 설정
+.vscode/
